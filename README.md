@@ -1,7 +1,7 @@
 
 <div style="text-align: center; display: flex; flex-direction: column; justify-content: center; align-items: center;" align="center">
 
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=f59e0b&multiline=true&random=true&width=435&lines=Hi+👋,+ I'm+Abdulrehman!+✨" alt="welcome">
+[![Code Time](https://wakatime.com/badge/user/8bbdb7df-f0cd-474c-9297-ea6bc914e6c9.svg)](https://wakatime.com/@8bbdb7df-f0cd-474c-9297-ea6bc914e6c9)
 
     https://code-abdulrehman.vercel.app/
 
