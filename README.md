@@ -5,50 +5,6 @@
 
     https://code-abdulrehman.vercel.app/
 
-# <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="80">   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=30&weight=700&pause=1000&color=e11d48&multiline=true&random=true&width=435&lines=My+Skills+and+Projects:" alt="Skills"> 
-</div>
-
-
-<div style="text-align: center; display: flex; justify-content: center; "  align="center">
-   <a href="https://vite-ai2.vercel.app/" target="_blank" style="margin-left: 12px;">
-    <img alt="project" src="https://img.shields.io/badge/Ai-Chatbot%20-%23064663?&style=for-the-badge&logo=gemini&logoColor=white"/>
-</a>
-
-   <a href="https://e-bag.vercel.app/" target="_blank" style="margin-left: 12px;">
-        <img alt="project" src="https://img.shields.io/badge/e-bag%20-%230f766e.svg?&style=for-the-badge&logo=eg&logoColor=white"/>
-</a>
-<a href="https://cashzap.netlify.app/" target="_blank" style="margin-left: 12px;">
-        <img alt="project" src="https://img.shields.io/badge/Cash-Zap%20-%23f59e0b.svg?&style=for-the-badge&logo=Cash-Zap&logoColor=white"/>
-    </a>
-
-  <a href="https://github-scroller.vercel.app/" target="_blank" style="margin-left: 12px;">
-      <img alt="project" src="https://img.shields.io/badge/Github-Scroller%20-%239333ea.svg?&style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-    <a href="https://puter-hosting-app.vercel.app/" target="_blank" style="margin-left: 12px;">
-<img alt="project" src="https://img.shields.io/badge/Puter-Hosting%20-%2300BFFF.svg?&style=for-the-badge&logo=internet-explorer&logoColor=white"/>
-  </a>
-  
-
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center;" align="center">
-  <img alt="HTML5" src="https://img.shields.io/badge/html5%20-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white"/>
-  <img alt="CSS3" src="https://img.shields.io/badge/css3%20-%231572B6.svg?&style=for-the-badge&logo=css3&logoColor=white"/>
-  <img alt="TailwindCSS" src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-
-
-  <img alt="JavaScript" src="https://img.shields.io/badge/javascript%20-%23323330.svg?&style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
-  <img alt="React" src="https://img.shields.io/badge/react%20-%2320232a.svg?&style=for-the-badge&logo=react&logoColor=%2361DAFB"/>
-
-
-   <img alt="Git" src="https://img.shields.io/badge/git%20-%23F05033.svg?&style=for-the-badge&logo=git&logoColor=white"/>
-  <img alt="GitHub" src="https://img.shields.io/badge/github%20-%23121011.svg?&style=for-the-badge&logo=github&logoColor=white"/>
-
-  <img alt="Vercel" src="https://img.shields.io/badge/vercel%20-%23121011.svg?&style=for-the-badge&logo=vercel&logoColor=white"/>
-
-</div>
-<br>
-<img src="https://i.ibb.co/CQkjX8D/divider.gif" alt="divider" border="0" height="60" width="100%">
- 
 
 
 
@@ -57,22 +13,17 @@
   ### <b style="color: #e11d48;">Consider these possibilities:</b>  
 
     
- <a href="https://code-abdulrehman.vercel.app" style="color: #e11d48; font-weight: bold;">Portfolio Web</a> ✨ 
+ <a href="https://docs.google.com/spreadsheets/d/1BEQc6yUOHxgZRULBS-7Qg4mZnge5ylxdhpsgHArHTIY/edit?gid=0#gid=0" style="color: #e11d48; font-weight: bold;">Porjects List</a> ✨ 
 
 
-    - 🌐 I’m currently working on Dycoders.
-    
-    - 📚 I’m learning AI chatbot integration into websites.
+    - 🌐 Async Frontend Dev · I help SaaS founders & senior devs ship faster · React, Next.js, AI integrations
     
     - 🤝 Open to collaborating on Web Projects
     
     - 💬 Feel free to discuss anything with me.
 
-    - ⚡ Fun fact **I think I am funny.**
 </div>
 
-<br />
- 
 <br />
  
 
@@ -90,14 +41,4 @@
     <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-abdulrehman&layout=compact&title_color=e11d48&text_color=f59e0b&bg_color=ffffff00&hide_border=true"/>
   </a>
   
-
-
-
-
-
-</div>
-<img src="https://i.ibb.co/CQkjX8D/divider.gif" alt="divider" border="0" height="40" width="100%">
-<div style="text-align: center; display: flex; justify-content: center; align-items: center;"  align="center">
-  
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=f59e0b&multiline=true&random=true&width=450&lines=Thank+you+for+visiting+my+profile!+😊+." alt="Thanks">
 </div>
